@@ -1,0 +1,33 @@
+Titanic Dataset - Exploratory Data Analysis (EDA)
+
+## Project Overview
+This project performs **Exploratory Data Analysis (EDA)** on the classic **Titanic dataset** to uncover survival patterns and key factors influencing passenger survival. The analysis includes **data cleaning, feature engineering, statistical summaries, and visualizations** to better understand relationships between passenger attributes (class, age, gender, fare, embarkation point) and survival rate
+## Features
+- ✅ Data loading and cleaning (handling missing values, creating new features)
+- ✅ Statistical summaries for numerical and categorical variables
+- ✅ Visual exploration with plots (countplots, histograms, boxplots, heatmaps)
+- ✅ Correlation analysis between variables
+- ✅ Key insights summarizing survival trends
+## Dataset
+The dataset contains the following columns:
+
+`PassengerId, Survived, Pclass, Name, Sex, Age, SibSp, Parch, Ticket, Fare, Cabin, Embarked`
+
+---
+
+## Insights & Findings
+- Overall survival rate is **~38%**
+- **Females** had much higher survival rates (~74%) than males (~19%)
+- **1st class passengers** survived more than 3rd class passengers
+- **Children** had better chances of survival compared to adults
+- Higher fare and having a cabin were positively correlated with survival
+
+---
+
+## Visualizations
+- **Countplots** for Survival by Gender, Class, and Embarkation Port
+- **Histograms & Boxplots** for Age and Fare distribution
+- **Heatmap** to visualize correlations between numerical variables
+- **Barplots** for Family Size vs Survival
+
+
